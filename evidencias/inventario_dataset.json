@@ -1,0 +1,27 @@
+{
+  "fonte": "fontes/sprint3-mlm/data/dados_iot_ml.csv",
+  "revisao": "9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897",
+  "observacoes": 1400,
+  "colunas": 13,
+  "variaveis_explicativas": 12,
+  "alvo": "risco_alto",
+  "contagem_classes": {
+    "0": 815,
+    "1": 585
+  },
+  "valores_ausentes_por_coluna": {
+    "temperatura_c": 0,
+    "umidade_pct": 0,
+    "perda_pacotes_pct": 0,
+    "latencia_ms": 0,
+    "tentativas_login_falhas": 0,
+    "idade_firmware_dias": 0,
+    "consumo_cpu_pct": 0,
+    "trafego_saida_kbps": 0,
+    "criptografia_ativa": 0,
+    "protocolo": 0,
+    "rede": 0,
+    "tipo_equipamento": 0,
+    "risco_alto": 0
+  }
+}

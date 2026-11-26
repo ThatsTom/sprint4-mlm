@@ -1,0 +1,13 @@
+variavel,importancia_media_auc,desvio_padrao,fonte,celula,revisao
+perda_pacotes_pct,0.0430,0.0148,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+tentativas_login_falhas,0.0400,0.0089,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+temperatura_c,0.0379,0.0116,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+criptografia_ativa,0.0372,0.0082,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+umidade_pct,0.0315,0.0081,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+latencia_ms,0.0281,0.0113,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+idade_firmware_dias,0.0070,0.0224,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+trafego_saida_kbps,0.0051,0.0027,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+tipo_equipamento,0.0006,0.0032,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+rede,-0.0008,0.0039,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+protocolo,-0.0010,0.0075,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+consumo_cpu_pct,-0.0088,0.0043,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,27,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897

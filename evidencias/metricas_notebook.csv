@@ -1,0 +1,3 @@
+modelo,accuracy,precision,recall,f1,roc_auc,fonte,celula,revisao
+Regressao Logistica,0.7107,0.6875,0.5641,0.6197,0.7558,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,19,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+Random Forest ajustada,0.6929,0.6348,0.6239,0.6293,0.7319,fontes/sprint3-mlm/modelagem_machine_learning.ipynb,19,9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897

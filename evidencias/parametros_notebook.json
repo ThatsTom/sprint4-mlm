@@ -1,0 +1,33 @@
+{
+  "fonte": "fontes/sprint3-mlm/modelagem_machine_learning.ipynb",
+  "revisao": "9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897",
+  "indice_celulas": "Indices JSON iniciados em zero",
+  "modelo": "Random Forest ajustada",
+  "celula_parametros_e_validacao_cruzada": 15,
+  "random_state": 42,
+  "class_weight": "balanced",
+  "melhores_hiperparametros": {
+    "modelo__max_depth": null,
+    "modelo__min_samples_leaf": 6,
+    "modelo__n_estimators": 300
+  },
+  "selecao_no_treino": {
+    "metodo": "GridSearchCV",
+    "registros_treino": 1120,
+    "folds": 5,
+    "scoring": "f1",
+    "melhor_f1_medio_exibido": 0.5931,
+    "precisao_exibida": "Quatro casas decimais, conforme a saida preservada",
+    "grade": {
+      "modelo__n_estimators": [150, 300],
+      "modelo__max_depth": [4, 7, null],
+      "modelo__min_samples_leaf": [1, 3, 6]
+    }
+  },
+  "avaliacao_final_no_holdout": {
+    "celula_metricas": 19,
+    "registros_teste": 280,
+    "f1_exibido": 0.6293,
+    "observacao": "Resultado do teste reservado; distinto do F1 medio usado na selecao por validacao cruzada."
+  }
+}

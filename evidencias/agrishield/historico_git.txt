@@ -1,0 +1,24 @@
+Referência: 25/11/2026. Histórico local, sem alteração do repositório.
+Repositório: https://github.com/ThatsTom/agrishield.git
+HEAD: a88d79239f43a9f7acad8a089f18ae2b3066ec0d
+Branch: main
+
+a88d79239f43a9f7acad8a089f18ae2b3066ec0d 2026-10-28 Preserva e-mails do ambiente compartilhado
+97c7bd78ab890ed57a3fa93cd125fa08d35fd7c4 2026-10-28 Remove marca antiga e adota identidade AgriShield
+6804aae3d3fab01a75a9c03f237f7d7fc97e8dd2 2026-10-27 feat: explain each hazard inside its calculation accordion
+c414ae661ed0d881e42ab7f79d849f03a9ff81de 2026-10-27 fix: explain hydric exposure with latest calculable day
+a07d4e8d62d4e9ce6557d31acb974b4ffde21644 2026-10-27 ui: destaca explicacao IA abaixo da referencia de decisao
+19d1c354aff05b9b0f2d30a4376807020251aec3 2026-10-27 chore: prepara publicacao Vercel e ferramentas locais
+2404c36b2debb0bba73021d5f61ce76948337fbd 2026-10-27 adicionando att do grupo
+a0cac69af7b5d40d417931bffc4c7c34c90d70b9 2026-10-26 adicionando variaveis earth
+a5bea7ba064bf676054ba16d8e807981b67698da 2026-10-26 removendo erro de arquivar
+099199653e69934687437b51dbd5b11593a64de9 2026-10-26 adicionando arquivos atuais
+2624934e0ac48b99c5da57fec74dbd033a446189 2026-09-15 subindo arquivos git atuais
+20b556f79591261acc4ab348a1ab997fcf4b4de9 2026-08-29 adicionando readme att
+68393572212ebf5d3ca7b0be57c413106ad712c6 2026-08-29 adicionando arquivos
+b73487b46f8b700a71017e916e7b9eee65c8e3cb 2026-08-29 first commit
+
+Tags: (nenhuma)
+Branches: * main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main

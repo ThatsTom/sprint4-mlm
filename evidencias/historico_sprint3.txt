@@ -1,0 +1,42 @@
+Repositorio: https://github.com/ThatsTom/sprint3-mlm
+Revisao de referencia: 9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+Historico ancestral da revisao fixa; datas e caminhos conforme registros Git.
+
+Commit: 9e5bfbd22c6e6b74a4570c39d1b61ecbaa061897
+Data: 2026-09-01T09:16:00-03:00
+Assunto: att readme
+
+M	README.md
+Commit: cccdd7b64362931342a7eeb89d11638573854cd8
+Data: 2026-08-30T20:16:20-03:00
+Assunto: add arquivos
+
+A	.gitignore
+A	CHECKLIST_ENTREGA.md
+A	COMO_TESTAR.md
+A	RESUMO_RESULTADOS.md
+A	abrir_notebook.bat
+A	data/dados_iot_ml.csv
+A	modelagem_machine_learning.html
+A	modelagem_machine_learning.ipynb
+A	participantes do grupo.txt
+A	requirements.txt
+A	resultados/comparacao_metricas.png
+A	resultados/curvas_roc.png
+A	resultados/importancia_variaveis.csv
+A	resultados/importancia_variaveis.png
+A	resultados/matriz_confusao_logistica.png
+A	resultados/matriz_confusao_random_forest.png
+A	resultados/melhores_hiperparametros.json
+A	resultados/metricas_modelos.csv
+A	resultados/tuning_random_forest.png
+A	run_validacao.bat
+A	src/__init__.py
+A	src/gerar_dados.py
+A	src/modelagem.py
+A	validar_projeto.py
+Commit: d19084cbb79875244e80e45797573f232d563e28
+Data: 2026-08-30T20:12:46-03:00
+Assunto: first commit
+
+A	README.md

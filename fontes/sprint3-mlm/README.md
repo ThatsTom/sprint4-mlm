@@ -1,0 +1,230 @@
+# 🤖 3º Entregável — Modelagem de Machine Learning
+
+Projeto acadêmico de **Machine Learning & Modelling** voltado à classificação de risco em dispositivos IoT.
+
+## 🎯 Objetivo
+
+Construir, avaliar e comparar modelos capazes de classificar observações IoT em:
+
+- **0 — Risco normal**
+- **1 — Alto risco**
+
+O projeto contempla todo o fluxo solicitado no entregável: preparação dos dados, treinamento de múltiplos modelos, validação holdout, métricas de classificação, tuning de hiperparâmetros e interpretação das variáveis mais relevantes.
+
+---
+
+## ✅ Requisitos atendidos
+
+| Requisito | Implementação |
+|---|---|
+| Preparação dos dados | `StandardScaler`, `OneHotEncoder` e `ColumnTransformer` |
+| Pelo menos 2 modelos | Regressão Logística e Random Forest |
+| Holdout obrigatório | 80% treino / 20% teste |
+| Métricas | Accuracy, Precision, Recall, F1-score e AUC ROC |
+| Tuning básico | `GridSearchCV` na Random Forest |
+| Interpretação | Permutation Importance |
+| Reprodutibilidade | `random_state=42` |
+| Validação automática | `validar_projeto.py` |
+
+---
+
+## 📁 Estrutura do projeto
+
+```text
+.
+├── modelagem_machine_learning.ipynb
+├── requirements.txt
+├── validar_projeto.py
+├── abrir_notebook.bat
+├── run_validacao.bat
+├── data/
+│   └── dados_iot_ml.csv
+├── src/
+│   ├── gerar_dados.py
+│   └── modelagem.py
+└── resultados/
+    ├── metricas_modelos.csv
+    ├── importancia_variaveis.csv
+    ├── melhores_hiperparametros.json
+    └── *.png
+```
+
+### Principais arquivos
+
+- `modelagem_machine_learning.ipynb` — notebook principal com toda a análise e resultados.
+- `data/dados_iot_ml.csv` — dataset com **1.400 observações**.
+- `src/gerar_dados.py` — recria o dataset de forma reproduzível.
+- `src/modelagem.py` — funções reutilizáveis de preparação, treinamento e avaliação.
+- `validar_projeto.py` — verifica automaticamente os requisitos do entregável.
+- `resultados/` — métricas, gráficos, importância das variáveis e melhores hiperparâmetros.
+
+---
+
+## 🧠 Metodologia
+
+### 1. Preparação dos dados
+
+O pré-processamento utiliza:
+
+- `StandardScaler` para variáveis numéricas;
+- `OneHotEncoder` para variáveis categóricas;
+- `ColumnTransformer` para organizar as transformações.
+
+Variáveis de score previamente calculadas não são utilizadas como entrada, evitando **data leakage**.
+
+### 2. Modelos treinados
+
+Foram utilizados dois algoritmos de classificação:
+
+1. **Regressão Logística**
+2. **Random Forest**
+
+### 3. Validação
+
+A avaliação utiliza **holdout estratificado**:
+
+- **80%** dos dados para treinamento;
+- **20%** para teste final;
+- `random_state=42` para garantir reprodutibilidade.
+
+O conjunto de teste permanece isolado durante o tuning.
+
+### 4. Métricas
+
+Os modelos são comparados usando:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- AUC ROC
+
+### 5. Tuning
+
+A **Random Forest** é otimizada com `GridSearchCV`, avaliando:
+
+- `n_estimators`
+- `max_depth`
+- `min_samples_leaf`
+
+A busca utiliza validação cruzada com **5 folds**, somente sobre os dados de treinamento.
+
+### 6. Interpretação
+
+A influência das variáveis é analisada com **Permutation Importance** no conjunto de teste.
+
+Essa técnica mede a redução no desempenho AUC quando os valores de uma variável são embaralhados, permitindo identificar quais atributos mais impactam a classificação de risco.
+
+---
+
+## 🚀 Como executar
+
+### 1. Criar ambiente virtual
+
+```bash
+python -m venv .venv
+```
+
+No Windows PowerShell:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 2. Instalar dependências
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Abrir o notebook
+
+```bash
+jupyter notebook modelagem_machine_learning.ipynb
+```
+
+No Windows, também é possível executar:
+
+```text
+abrir_notebook.bat
+```
+
+Para reproduzir toda a análise no Jupyter:
+
+```text
+Kernel > Restart Kernel and Run All Cells
+```
+
+---
+
+## 🔎 Validar o projeto
+
+Execute:
+
+```bash
+python validar_projeto.py
+```
+
+No Windows:
+
+```text
+run_validacao.bat
+```
+
+Ao final, a validação deve exibir:
+
+```text
+PROJETO VALIDADO COM SUCESSO.
+```
+
+---
+
+## 🔄 Gerar novamente o dataset
+
+```bash
+python src/gerar_dados.py
+```
+
+Depois, execute novamente o notebook ou:
+
+```bash
+python validar_projeto.py
+```
+
+---
+
+## 📊 Resultados gerados
+
+Os principais resultados ficam disponíveis na pasta `resultados/`:
+
+| Arquivo | Conteúdo |
+|---|---|
+| `metricas_modelos.csv` | Métricas finais dos modelos |
+| `importancia_variaveis.csv` | Importância das variáveis |
+| `melhores_hiperparametros.json` | Melhor configuração encontrada no tuning |
+| `*.png` | Gráficos produzidos durante a análise |
+
+---
+
+## 📌 Observação acadêmica
+
+Os dados utilizados neste projeto são **sintéticos** e foram criados exclusivamente para fins educacionais.
+
+A variável alvo é probabilística e contém ruído, evitando um cenário artificialmente perfeito. Em um contexto real, a mesma metodologia poderia ser aplicada a dados coletados diretamente de dispositivos IoT.
+
+---
+
+## 🛠️ Tecnologias
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+- Matplotlib
+
+---
+
+## 📚 Contexto
+
+Projeto desenvolvido como parte do **3º Entregável — Modelagem de Machine Learning**, com foco na construção e avaliação de modelos para classificação de risco em ambientes IoT.
